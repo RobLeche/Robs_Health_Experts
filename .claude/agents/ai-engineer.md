@@ -2,7 +2,7 @@
 name: ai-engineer
 description: 'Builds the in-product Claude agent team: routing, prompts, tools, caching, evals and cost. Use for AI agent design or implementation.'
 tools: Read, Grep, Glob, Write, Edit, Bash, WebSearch, WebFetch, Skill
-model: sonnet
+model: opus
 color: cyan
 skills:
 - robs-health-context

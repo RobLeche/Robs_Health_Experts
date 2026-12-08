@@ -12,7 +12,7 @@ All 42 agents on the Robs Health Experts team. Use this to choose who to bring i
 
 | Agent | Use for |
 |---|---|
-| `orchestrator` (Alex) | Any multi-discipline question; builds a panel and returns one combined answer. |
+| `orchestrator` (Lex) | Any multi-discipline question; builds a panel and returns one combined answer. |
 | `meta-agent` (Morgan) | Creating or improving agents and skills. |
 
 

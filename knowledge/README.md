@@ -6,7 +6,7 @@ Never put secrets, real users' health data, or peptide dosing or sourcing materi
 
 | Folder | Agent |
 |---|---|
-| [`orchestrator/`](orchestrator/README.md) | Alex, Orchestrator |
+| [`orchestrator/`](orchestrator/README.md) | Lex, Orchestrator |
 | [`meta-agent/`](meta-agent/README.md) | Morgan, Meta Agent |
 | [`fitness-business-strategist/`](fitness-business-strategist/README.md) | Marcus, Fitness Business Strategist |
 | [`product-manager/`](product-manager/README.md) | Priya, Product Manager |

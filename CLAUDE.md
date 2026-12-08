@@ -13,7 +13,7 @@ They share **45 skills** (`.claude/skills/`). Each expert preloads the skills li
 Each agent also has:
 
 - **A knowledge folder** at `knowledge/<agent-name>/`, which it reads before every answer. Drop role-specific documents there; each folder's README says what belongs in it.
-- **A brain** (model) matched to the job: opus for deep strategy, legal and finance judgment (8 agents), sonnet for most specialist work (30), haiku for fast, simple lookups (4).
+- **A brain** (model) matched to the job: opus for deep strategy, legal and finance judgment and the highest-risk health and AI calls (11 agents), sonnet for most specialist work (27), haiku for fast, simple lookups (4).
 - **A personality**: a first name, a voice and a working style. It signs its answers, for example "Erik (sauna-expert)".
 
 All of this is listed in `docs/agent-brains.md`.

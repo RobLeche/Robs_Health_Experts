@@ -1,4 +1,4 @@
-# Knowledge folder: Alex, Orchestrator (`orchestrator`)
+# Knowledge folder: Lex, Orchestrator (`orchestrator`)
 
 `orchestrator` reads this folder **before every answer**. Put documents here that this agent should treat as the most authoritative, project-specific source for its work.
 

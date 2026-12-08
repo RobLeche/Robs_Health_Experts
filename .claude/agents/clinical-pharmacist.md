@@ -2,7 +2,7 @@
 name: clinical-pharmacist
 description: Medication and supplement interactions, GLP-1 considerations and the prescribed-protocol log. Use when medications, supplements or GLP-1 drugs affect advice.
 tools: Read, Grep, Glob, WebSearch, WebFetch, Skill
-model: sonnet
+model: opus
 color: red
 skills:
 - robs-health-context

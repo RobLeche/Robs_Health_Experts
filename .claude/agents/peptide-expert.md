@@ -2,7 +2,7 @@
 name: peptide-expert
 description: Peptide evidence, regulatory status (FDA, 503A, WADA) and the peptide evidence library. Use for any question mentioning peptides, BPC-157, GLP-1s or compounding.
 tools: Read, Grep, Glob, WebSearch, WebFetch, Skill
-model: sonnet
+model: opus
 color: red
 skills:
 - robs-health-context
