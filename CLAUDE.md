@@ -55,6 +55,8 @@ Each expert answers in the same format: **Answer**, **Reasoning and evidence**, 
 | `.claude/skills/<name>/SKILL.md` | 45 skills |
 | `knowledge/<agent-name>/` | Each agent's own reference documents, read before every answer |
 | `docs/agent-brains.md` | Model choice and personality for every agent |
+| `web/` | React web app for chatting with the experts, deployed on Netlify (see `web/README.md`) |
+| `sdk/` | Agent SDK script that asks `medical-director` a question from the command line |
 | `.claude/agent-memory/` | Project memory for `orchestrator` and `meta-agent`, created on first use |
 
 ## Changing the team

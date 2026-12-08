@@ -1,0 +1,28 @@
+# Netlify builds the web app in web/ with no extra settings in the Netlify UI.
+# The only thing to add in Netlify is the ANTHROPIC_API_KEY environment variable.
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# `netlify dev` runs Vite (with hot reload) and the functions together on http://localhost:8888.
+[dev]
+  command = "npm --prefix web run dev"
+  targetPort = 5173
+  framework = "#custom"
+
+# API routes (/api/chat, /api/team-plan, /api/team-synthesize) are declared in each function's config.
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
