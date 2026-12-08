@@ -5,6 +5,7 @@ A web chat for your expert team:
 - **Sidebar:** all 42 agents, with each agent's first name, role, model (opus, sonnet or haiku) and voice. Hover a card to see its working style.
 - **Chat with one expert:** streams that expert's answer. Each expert keeps its own conversation.
 - **Ask the whole team:** Lex (the orchestrator) chooses the experts and writes each one a brief. The experts answer in parallel, and you can open each report. Lex then combines them into one answer.
+- **Light, dark or auto:** switch themes at the bottom of the sidebar. Auto follows your device setting. The look is frosted glass over a cedar sauna wall; devices that turn off transparency get solid panels instead.
 
 Conversations are saved in your browser's local storage. **New chat** clears the current one.
 
