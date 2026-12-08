@@ -67,7 +67,7 @@ Start each prompt with `/consult-experts`, `@agent-orchestrator`, or "Use the or
 /consult-experts Design the sauna session logger and "heat dose" score for the MVP. Users should be able to log temperature, duration and rounds, see how sauna affects next-day recovery, and never be nudged into unsafe sessions. Give me the scoring formula, the safety limits, the screens, and what data we need from wearables.
 ```
 
-**Experts it brings in:**
+**Experts it will likely bring in** (the orchestrator decides each time):
 - `sauna-expert` designs the protocols and the score.
 - `heat-safety-physician` sets the limits and contraindications. This review is required for any heat question.
 - `recovery-scientist` links sessions to HRV and sleep.
@@ -81,7 +81,7 @@ Start each prompt with `/consult-experts`, `@agent-orchestrator`, or "Use the or
 @agent-orchestrator A beta user asked why we won't tell them how much BPC-157 to take, and they're threatening to leave for an app that will. How should the product respond, in-app and in support? What can the peptide library say, and what should our policy and copy look like?
 ```
 
-**Experts it brings in:**
+**Experts it will likely bring in** (the orchestrator decides each time):
 - `peptide-expert` and `regulatory-specialist` give the evidence and regulatory status. This review is required for any peptide question.
 - `health-tech-attorney` covers liability and claims.
 - `ux-writer` drafts the in-app wording.
@@ -96,7 +96,7 @@ The orchestrator removes any dosing or sourcing detail before it answers.
 Use the orchestrator subagent to plan how our calorie and food tracker should work for people on a prescribed GLP-1 who lift weights. I want protein targets, minimum calorie floors, how the Training Programmer should adjust, how we avoid triggering disordered eating, and what we must never say about the medication.
 ```
 
-**Experts it brings in:**
+**Experts it will likely bring in** (the orchestrator decides each time):
 - `sports-dietitian` sets the targets.
 - `clinical-pharmacist` covers GLP-1 side effects that affect training and food.
 - `eating-disorder-specialist` designs the floors and a No-Numbers mode. This review is required for any dieting question.
@@ -110,7 +110,7 @@ Use the orchestrator subagent to plan how our calorie and food tracker should wo
 /consult-experts We have $15K and 12 weeks. Give me a launch plan for the iOS beta: what ships in the MVP, how we get the first 1,000 users, what it costs per month to run, what has to be true before we spend on paid ads, and what could get us rejected from the App Store.
 ```
 
-**Experts it brings in:**
+**Experts it will likely bring in** (the orchestrator decides each time):
 - `product-manager` sets the MVP scope.
 - `growth-lead`, `community-manager` and `seo-content-strategist` cover acquisition.
 - `finance-lead` covers the budget and costs. This review is required for any money question.
