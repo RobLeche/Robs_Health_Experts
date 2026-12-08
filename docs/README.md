@@ -23,6 +23,7 @@ Research date: December 2026. Each topic file lists its sources at the bottom.
 | 7 | Biggest risks | [07-risks.md](07-risks.md) | Peptide regulation and App Store medical rules are the top risks. Then AI-advice harm, health-data privacy law, and retention. |
 | — | Expert roster | [expert-roster.md](expert-roster.md) | 40 advisory expert agents with one-line job descriptions, 40 shared skills mapped to the agents that use them, and owners for each in-product agent. |
 | — | Agent team | [../CLAUDE.md](../CLAUDE.md) | How to use the 42 subagents in `.claude/agents/` (40 experts + orchestrator + meta-agent) and 45 skills in `.claude/skills/`. |
+| — | How to talk to your experts | [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md) | Example prompts: ask one expert, get one combined answer from several through the orchestrator, or ask the whole team. |
 
 ## Executive summary
 

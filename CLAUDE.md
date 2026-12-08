@@ -21,6 +21,7 @@ They share **45 skills** (`.claude/skills/`). Each expert preloads the skills li
 | To see or edit the team | `/agents` |
 
 The full list of agents, their jobs and a routing table is in `.claude/skills/team-directory/SKILL.md`.
+Example prompts are in `docs/how-to-talk-to-your-experts.md`.
 
 Each expert answers in the same format: **Answer**, **Reasoning and evidence**, **Risks and open questions**, **Handoffs**. The orchestrator returns: **Answer**, **Why**, **What each expert said**, **Risks**, **Next steps**.
 
