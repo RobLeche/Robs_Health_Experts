@@ -24,6 +24,7 @@ Research date: December 2026. Each topic file lists its sources at the bottom.
 | — | Expert roster | [expert-roster.md](expert-roster.md) | 40 advisory expert agents with one-line job descriptions, 40 shared skills mapped to the agents that use them, and owners for each in-product agent. |
 | — | Agent team | [../CLAUDE.md](../CLAUDE.md) | How to use the 42 subagents in `.claude/agents/` (40 experts + orchestrator + meta-agent) and 45 skills in `.claude/skills/`. |
 | — | How to talk to your experts | [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md) | Example prompts: ask one expert, get one combined answer from several through the orchestrator, or ask the whole team. |
+| — | Agent brains | [agent-brains.md](agent-brains.md) | Which model each agent runs on and why, plus each agent's name, voice and working style. Each agent also reads its own `knowledge/<agent-name>/` folder before answering. |
 
 ## Executive summary
 

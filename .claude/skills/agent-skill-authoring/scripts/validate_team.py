@@ -110,6 +110,10 @@ for f in sorted(os.listdir(AGENTS)) if os.path.isdir(AGENTS) else []:
         errors.append(f"agent {name}: empty system prompt")
     agents[name] = sk
 
+for name in agents:
+    if not os.path.isfile(os.path.join(ROOT, "knowledge", name, "README.md")):
+        warnings.append(f"agent {name}: missing knowledge/{name}/README.md")
+
 if not 10 <= len(agents) <= 50:
     errors.append(f"team has {len(agents)} agents; keep it between 10 and 50")
 used = {s for sk in agents.values() for s in sk}

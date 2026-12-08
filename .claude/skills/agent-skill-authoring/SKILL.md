@@ -20,10 +20,12 @@ description: Official Claude Code format rules and this project's conventions fo
 - `$ARGUMENTS` substitutes user arguments.
 
 ## Project conventions
-- Agent body sections: role line → Job → Focus → How you work → Guardrails → Output format → Colleagues.
+- Agent body sections: role line → Job → Focus → Your personality → How you work → Guardrails → Output format → Colleagues.
+- Step 0 of "How you work" is always: read `knowledge/<agent-name>/` (Glob it, read README.md and any relevant documents) before answering. Every agent has `knowledge/<agent-name>/README.md` listing which documents belong there.
+- Every agent has a personality: a unique first name, a one-line voice and a one-line working style. It signs answers as "First (agent-name)". Personality never overrides guardrails.
 - Every agent preloads `robs-health-context`. Leaf experts have no `Agent` tool; only `orchestrator` and `meta-agent` coordinate or build.
-- Medical, legal, peptide and coordinating agents use `opus`; others `sonnet`.
-- After changes, update: `team-directory` skill, `docs/expert-roster.md` (if roster changes), and the counts in `CLAUDE.md`.
+- Models (see `docs/agent-brains.md`): `opus` for deep strategy, legal and finance judgment and the final medical sign-off; `sonnet` for most specialist work; `haiku` for fast, simple lookups and routine tasks that escalate anything risky.
+- After changes, update: `team-directory` skill, `docs/expert-roster.md` (if roster changes), `docs/agent-brains.md`, `knowledge/README.md`, and the counts in `CLAUDE.md`.
 - Validate: `python3 .claude/skills/agent-skill-authoring/scripts/validate_team.py`
 
 ## Improving an existing agent or skill

@@ -10,6 +10,14 @@ Around that research sits a team of **42 Claude Code subagents** that advise the
 
 They share **45 skills** (`.claude/skills/`). Each expert preloads the skills listed for it in the roster, plus `robs-health-context`.
 
+Each agent also has:
+
+- **A knowledge folder** at `knowledge/<agent-name>/`, which it reads before every answer. Drop role-specific documents there; each folder's README says what belongs in it.
+- **A brain** (model) matched to the job: opus for deep strategy, legal and finance judgment (8 agents), sonnet for most specialist work (30), haiku for fast, simple lookups (4).
+- **A personality**: a first name, a voice and a working style. It signs its answers, for example "Erik (sauna-expert)".
+
+All of this is listed in `docs/agent-brains.md`.
+
 ## How to use the team
 
 | You want | Do this |
@@ -45,6 +53,8 @@ Each expert answers in the same format: **Answer**, **Reasoning and evidence**, 
 | `docs/` | Market, customers, competitors, costs, free APIs, marketing, risks, and the expert roster |
 | `.claude/agents/` | 42 subagent definitions |
 | `.claude/skills/<name>/SKILL.md` | 45 skills |
+| `knowledge/<agent-name>/` | Each agent's own reference documents, read before every answer |
+| `docs/agent-brains.md` | Model choice and personality for every agent |
 | `.claude/agent-memory/` | Project memory for `orchestrator` and `meta-agent`, created on first use |
 
 ## Changing the team
@@ -55,4 +65,4 @@ Ask the `meta-agent` to make changes. If you edit by hand, follow `.claude/skill
 python3 .claude/skills/agent-skill-authoring/scripts/validate_team.py
 ```
 
-Keep the team between 10 and 50 agents. After adding or changing an agent, also update `team-directory` and `docs/expert-roster.md`. Agents added on disk load after a restart or through `/agents`.
+Keep the team between 10 and 50 agents. After adding or changing an agent, also update `team-directory`, `docs/expert-roster.md`, `docs/agent-brains.md` and its `knowledge/<agent-name>/README.md`. Agents added on disk load after a restart or through `/agents`.
